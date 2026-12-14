@@ -14,3 +14,5 @@ Damit fängt bei mir fast alles an.
 ## Stand
 Veröffentlicht, aber nie wirklich fertig.
 Was sich wann geändert hat, steht unter **Releases**.
+
+<img width="1800" height="500" alt="kofi-header" src="https://github.com/user-attachments/assets/3d60c0c4-4ef5-4c9a-9ecd-e5dbce893115" />
